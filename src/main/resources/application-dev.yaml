@@ -1,0 +1,11 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb+srv://rahulsawal360_db_user:pe4ITlJph3HCtKvc@cluster0.lz7beyv.mongodb.net/journaldb?appName=Cluster0
+      database: journaldb
+      auto-index-creation: true
+
+server:
+  port: 8080
+  servlet:
+    context-path: /journal

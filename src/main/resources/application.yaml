@@ -1,0 +1,18 @@
+spring:
+  profiles:
+    active: prod
+
+
+##logging:
+##  level:
+##    com:
+##      projecto:
+##        journalApp: TRACE
+#
+#logging:
+#  level:
+#    root: ERROR
+
+
+
+
