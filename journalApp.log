@@ -1,1 +1,1 @@
-00:04:06.737 [cluster-rtt-ClusterId{value='6991b7194a1131406bd9bc1a', description='null'}-ac-bcv3pmv-shard-00-01.lz7beyv.mongodb.net:27017] INFO  org.mongodb.driver.connection - Opened connection [connectionId{localValue:672, serverValue:124371}] to ac-bcv3pmv-shard-00-01.lz7beyv.mongodb.net:27017
+00:22:57.021 [SpringApplicationShutdownHook] INFO  org.mongodb.driver.connection - Opened connection [connectionId{localValue:673, serverValue:147844}] to ac-bcv3pmv-shard-00-02.lz7beyv.mongodb.net:27017
